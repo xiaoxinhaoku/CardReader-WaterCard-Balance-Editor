@@ -1,0 +1,10 @@
+# 反编译临时产物
+full_dump/
+jadx_out/
+apktool_out/
+*.apk
+*.keystore
+
+# Python
+__pycache__/
+*.pyc

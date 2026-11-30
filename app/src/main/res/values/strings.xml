@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 仅保留应用自有字符串；其余为第三方库合并进来的资源，已剔除 -->
+    <string name="app_name">CardReader</string>
+</resources>
